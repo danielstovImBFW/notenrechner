@@ -23,3 +23,16 @@ print("Noten:", noten)
 ergebnis = berechne_durchschnitt(noten)
 print("Durchschnitt:", ergebnis)
 print("Bewertung:", bewertung(ergebnis))
+
+print()
+print("-- Eigene Noten eingeben --")
+eingabe = input("Geben Sie Ihre Noten ein (durch Komma getrennt): ")
+
+if eingabe:
+    eigene_noten = [int(n) for n in eingabe.split(",")]
+else:
+    eigene_noten = []
+
+eigener_durchschnitt = berechne_durchschnitt(eigene_noten)
+print("Ihr Durchschnitt:", eigener_durchschnitt)
+print("Ihre Bewertung:", bewertung(eigener_durchschnitt))
