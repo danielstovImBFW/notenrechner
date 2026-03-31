@@ -1,4 +1,7 @@
 def berechne_durchschnitt(noten):
+    if not noten:
+        print("Keine Noten eingegeben. Durchschnitt kann nicht berechnet werden.")
+        return 0
     summe = 0
     for note in noten:
         summe += note
@@ -34,5 +37,6 @@ else:
     eigene_noten = []
 
 eigener_durchschnitt = berechne_durchschnitt(eigene_noten)
-print("Ihr Durchschnitt:", eigener_durchschnitt)
-print("Ihre Bewertung:", bewertung(eigener_durchschnitt))
+if eigener_durchschnitt is not None:
+    print("Ihr Durchschnitt:", eigener_durchschnitt)
+    print("Ihre Bewertung:", bewertung(eigener_durchschnitt))
